@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Large data files — don't push 600 wav files to GitHub
+data/raw/
+data/processed/
+data/augmented/
+
+# Model binaries — keep headers, skip the tflite binary
+models/tflite/
+models/checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
